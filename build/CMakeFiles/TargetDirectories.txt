@@ -1,0 +1,5 @@
+/home/deathcoald/homework/kurse/build/CMakeFiles/fastelf.dir
+/home/deathcoald/homework/kurse/build/CMakeFiles/fastelf_gui.dir
+/home/deathcoald/homework/kurse/build/CMakeFiles/run-gui.dir
+/home/deathcoald/homework/kurse/build/CMakeFiles/edit_cache.dir
+/home/deathcoald/homework/kurse/build/CMakeFiles/rebuild_cache.dir

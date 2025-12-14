@@ -1,0 +1,1 @@
+char a[50*1024*1024]; int main(){return a[0];}

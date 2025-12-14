@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/fastelf.dir/link.d CMakeFiles/fastelf.dir/src/main.cpp.o CMakeFiles/fastelf.dir/src/elf_parse.cpp.o CMakeFiles/fastelf.dir/src/memory_manager.cpp.o CMakeFiles/fastelf.dir/src/dep_resolver.cpp.o CMakeFiles/fastelf.dir/src/cache_manager.cpp.o CMakeFiles/fastelf.dir/src/reloc_optimizer.cpp.o -o fastelf  -ldl
