@@ -27,7 +27,7 @@ static void on_open_clicked(GtkButton*, gpointer) {
         nullptr
     );
 
-    gtk_file_chooser_set_current_folder(GTK_FILE_CHOOSER(dialog), "homework/kurse");
+    gtk_file_chooser_set_current_folder(GTK_FILE_CHOOSER(dialog), "/homework");
 
 
     if (gtk_dialog_run(GTK_DIALOG(dialog)) == GTK_RESPONSE_ACCEPT) {

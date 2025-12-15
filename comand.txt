@@ -2,3 +2,13 @@ rm -rf build
 cmake -S . -B build
 cmake --build build
 make -C build run-gui
+
+static build
+gcc hello.c -static -o hello_static
+
+dynamic build
+gcc hello.c -o hello_dynamic
+
+flags open 
+gcc show_graph.c -o show_graph -lcrypto -lcurl -lz
+
