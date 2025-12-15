@@ -1,13 +1,14 @@
 #include <stdio.h>
-#include <math.h>    
-#include <pthread.h>  
-#include <stdlib.h>   
-#include <string.h>   
+#include <zlib.h>
+#include <openssl/sha.h>
+#include <curl/curl.h>
 
 int main() {
-    double x = sqrt(2.0); 
-    pthread_t t;          
-    char *s = getenv("PATH"); 
-    printf("Hello, world! x=%f, PATH=%s\n", x, s);
+    const char *msg = "hello";
+
+    unsigned char hash[SHA256_DIGEST_LENGTH];
+    SHA256((const unsigned char*)msg, 5, hash);
+
+    printf("hash[0]=%02x\n", hash[0]);
     return 0;
 }

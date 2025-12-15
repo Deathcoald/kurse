@@ -19,12 +19,23 @@
 using namespace std;
 
 [[noreturn]]
-static void fallback_to_ld(const char* path, char** argv, char** envp) {
-    cerr << "[fallback] switching to system ld.so\n";
-    execve(path, argv, envp);
+static void fallback_to_ld(const char* target, char** argv, char** envp) {
+    const char* ld = "/lib64/ld-linux-x86-64.so.2";
+
+    std::vector<char*> new_argv;
+    new_argv.push_back(const_cast<char*>(ld));
+    new_argv.push_back(const_cast<char*>(target));
+
+    for (int i = 2; argv[i]; i++)
+        new_argv.push_back(argv[i]);
+
+    new_argv.push_back(nullptr);
+
+    execve(ld, new_argv.data(), envp);
     perror("execve fallback failed");
     _exit(127);
 }
+
 
 
 enum class LogLevel {

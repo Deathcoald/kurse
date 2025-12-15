@@ -67,7 +67,7 @@ include CMakeFiles/run-gui.dir/compiler_depend.make
 include CMakeFiles/run-gui.dir/progress.make
 
 CMakeFiles/run-gui: fastelf_gui
-	env -i HOME=/home/deathcoald DISPLAY=:0 XAUTHORITY=/run/user/1000/.mutter-Xwaylandauth.H7VFH3 PATH=/usr/bin:/bin /home/deathcoald/homework/kurse/build/fastelf_gui
+	env -i HOME=/home/deathcoald DISPLAY=:0 XAUTHORITY=/run/user/1000/.mutter-Xwaylandauth.TFR8G3 PATH=/usr/bin:/bin /home/deathcoald/homework/kurse/build/fastelf_gui
 
 CMakeFiles/run-gui.dir/codegen:
 .PHONY : CMakeFiles/run-gui.dir/codegen
